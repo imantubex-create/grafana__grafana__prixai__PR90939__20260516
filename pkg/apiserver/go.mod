@@ -1,6 +1,6 @@
 module github.com/grafana/grafana/pkg/apiserver
 
-go 1.21.10
+go 1.24.0
 
 require (
 	github.com/google/go-cmp v0.6.0
